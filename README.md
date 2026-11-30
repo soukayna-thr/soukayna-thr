@@ -6,8 +6,8 @@ AI Engineer & Data Scientist | Deep Learning | Mathematics Enthusiast
 I'm an AI Engineer & Data Scientist, building AI based systems. I bridge research and turning prototypes into systems that run at scale.
 
 - *Currently working as:* AI Engineer
-- *Background in:*  { $\{AI, ML, DL, Mathematics\}$ }
-- *Exploring*: { $\{Technologies, Industries\}$ }
+- *Background in:*  {AI, ML, DL, Mathematics}
+- *Exploring*: {Technologies, Industries}
 
 #### Featured Projects
 
@@ -16,4 +16,6 @@ I'm an AI Engineer & Data Scientist, building AI based systems. I bridge researc
 - [EnergyOptimizer_PPO](https://github.com/soukayna-thr/EnergyOptimizer_PPO)  Energy Optimization of a Smart Building Using PPO.
 - [Recetta](https://github.com/soukayna-thr/Recetta) Android app for creating, viewing, editing, filtering, and deleting recipes.
 
+#### Featured Lessons
 
+- [Applied-Mathematics](https://github.com/soukayna-thr/Applied-Mathematics) Summary of the chapters in the Applied Mathematics modules.
